@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bgFin" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1118"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0" y1="220" x2="0" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgFin)"/>
+  <circle cx="660" cy="110" r="190" fill="#10B981" fill-opacity="0.11"/>
+  <circle cx="140" cy="400" r="170" fill="#6366F1" fill-opacity="0.12"/>
+
+  <!-- Dashboard Frame -->
+  <rect x="48" y="42" width="704" height="416" rx="18" fill="#101521" stroke="rgba(255,255,255,0.1)" stroke-width="1.5"/>
+
+  <!-- Top KPI Cards -->
+  <rect x="76" y="70" width="204" height="88" rx="12" fill="#161C2C" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="96" y="90" width="76" height="9" rx="3" fill="#94A3B8"/>
+  <rect x="96" y="114" width="112" height="18" rx="4" fill="#F8FAFC"/>
+  <rect x="220" y="90" width="42" height="18" rx="9" fill="rgba(16,185,129,0.2)"/>
+
+  <rect x="298" y="70" width="204" height="88" rx="12" fill="#161C2C" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="318" y="90" width="84" height="9" rx="3" fill="#94A3B8"/>
+  <rect x="318" y="114" width="104" height="18" rx="4" fill="#F8FAFC"/>
+  <rect x="442" y="90" width="42" height="18" rx="9" fill="rgba(56,189,248,0.2)"/>
+
+  <rect x="520" y="70" width="204" height="88" rx="12" fill="#161C2C" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="540" y="90" width="80" height="9" rx="3" fill="#94A3B8"/>
+  <rect x="540" y="114" width="108" height="18" rx="4" fill="#F8FAFC"/>
+  <rect x="664" y="90" width="42" height="18" rx="9" fill="rgba(99,102,241,0.24)"/>
+
+  <!-- Main Cashflow Chart -->
+  <rect x="76" y="178" width="426" height="252" rx="12" fill="#161C2C" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="98" y="198" width="130" height="12" rx="4" fill="#E2E8F0"/>
+  <line x1="98" y1="250" x2="480" y2="250" stroke="rgba(255,255,255,0.05)"/>
+  <line x1="98" y1="295" x2="480" y2="295" stroke="rgba(255,255,255,0.05)"/>
+  <line x1="98" y1="340" x2="480" y2="340" stroke="rgba(255,255,255,0.05)"/>
+  <line x1="98" y1="385" x2="480" y2="385" stroke="rgba(255,255,255,0.05)"/>
+
+  <path d="M98 360 C145 340, 175 300, 220 310 C265 320, 295 255, 345 268 C395 280, 430 225, 480 232 L480 390 L98 390 Z" fill="url(#areaGrad)"/>
+  <path d="M98 360 C145 340, 175 300, 220 310 C265 320, 295 255, 345 268 C395 280, 430 225, 480 232" stroke="#10B981" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <circle cx="345" cy="268" r="5" fill="#10B981" stroke="#0B1118" stroke-width="2"/>
+  <circle cx="480" cy="232" r="5" fill="#38BDF8" stroke="#0B1118" stroke-width="2"/>
+
+  <!-- Budget Breakdown Card -->
+  <rect x="520" y="178" width="204" height="252" rx="12" fill="#161C2C" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="540" y="198" width="110" height="12" rx="4" fill="#E2E8F0"/>
+  <rect x="540" y="232" width="164" height="36" rx="8" fill="rgba(255,255,255,0.04)"/>
+  <rect x="540" y="280" width="164" height="36" rx="8" fill="rgba(255,255,255,0.04)"/>
+  <rect x="540" y="328" width="164" height="36" rx="8" fill="rgba(255,255,255,0.04)"/>
+  <rect x="540" y="376" width="164" height="36" rx="8" fill="rgba(255,255,255,0.04)"/>
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 720" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="640" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#11131C"/>
+      <stop offset="55%" stop-color="#151929"/>
+      <stop offset="100%" stop-color="#0C0E14"/>
+    </linearGradient>
+    <radialGradient id="glowIndigo" cx="0.5" cy="0.35" r="0.55">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowSky" cx="0.78" cy="0.7" r="0.45">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="suitGrad" x1="320" y1="420" x2="320" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#272C42"/>
+      <stop offset="100%" stop-color="#141724"/>
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="320" y1="180" x2="320" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C98A63"/>
+      <stop offset="100%" stop-color="#A66B47"/>
+    </linearGradient>
+    <linearGradient id="rimLight" x1="180" y1="120" x2="480" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="720" rx="28" fill="url(#bgGrad)"/>
+  <rect width="640" height="720" rx="28" fill="url(#glowIndigo)"/>
+  <rect width="640" height="720" rx="28" fill="url(#glowSky)"/>
+
+  <!-- Subtle architectural grid lines -->
+  <g stroke="rgba(255,255,255,0.04)" stroke-width="1">
+    <line x1="0" y1="144" x2="640" y2="144"/>
+    <line x1="0" y1="288" x2="640" y2="288"/>
+    <line x1="0" y1="432" x2="640" y2="432"/>
+    <line x1="0" y1="576" x2="640" y2="576"/>
+    <line x1="160" y1="0" x2="160" y2="720"/>
+    <line x1="320" y1="0" x2="320" y2="720"/>
+    <line x1="480" y1="0" x2="480" y2="720"/>
+  </g>
+
+  <!-- Ambient ring behind portrait -->
+  <circle cx="320" cy="290" r="185" stroke="url(#rimLight)" stroke-width="1.5" stroke-dasharray="6 8"/>
+  <circle cx="320" cy="290" r="148" fill="rgba(99,102,241,0.07)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+  <!-- Stylized Developer Silhouette / Portrait -->
+  <!-- Shoulders & Jacket -->
+  <path d="M118 720 C125 560 198 486 278 468 L362 468 C442 486 515 560 522 720 Z" fill="url(#suitGrad)"/>
+  <path d="M262 468 L320 580 L378 468" fill="#181C2B"/>
+  <path d="M278 468 L320 554 L362 468" stroke="rgba(129,140,248,0.35)" stroke-width="2" fill="none"/>
+
+  <!-- Neck -->
+  <rect x="284" y="388" width="72" height="92" rx="34" fill="#9E6340"/>
+
+  <!-- Head -->
+  <rect x="234" y="196" width="172" height="214" rx="84" fill="url(#skinGrad)"/>
+
+  <!-- Hair -->
+  <path d="M232 276 C230 205 266 164 322 164 C378 164 410 205 408 276 C395 234 366 218 320 218 C274 218 245 234 232 276 Z" fill="#171A26"/>
+  <path d="M242 224 C264 178 308 166 346 172 C380 177 402 204 405 244 C382 214 345 204 304 206 C272 208 252 216 242 224 Z" fill="#1F2436"/>
+
+  <!-- Subtle Glasses -->
+  <rect x="255" y="276" width="52" height="36" rx="10" stroke="#E2E8F0" stroke-width="3" fill="rgba(15,23,42,0.22)"/>
+  <rect x="333" y="276" width="52" height="36" rx="10" stroke="#E2E8F0" stroke-width="3" fill="rgba(15,23,42,0.22)"/>
+  <line x1="307" y1="292" x2="333" y2="292" stroke="#E2E8F0" stroke-width="3"/>
+
+  <!-- Minimal eyes & smile -->
+  <circle cx="281" cy="294" r="4" fill="#0F172A"/>
+  <circle cx="359" cy="294" r="4" fill="#0F172A"/>
+  <path d="M294 346 Q320 364 346 346" stroke="#6E3F24" stroke-width="4" stroke-linecap="round" fill="none"/>
+
+  <!-- Subtle floating code badge -->
+  <g transform="translate(36, 36)">
+    <rect width="194" height="36" rx="18" fill="rgba(15,23,42,0.72)" stroke="rgba(255,255,255,0.12)"/>
+    <circle cx="20" cy="18" r="5" fill="#10B981"/>
+    <text x="34" y="22" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="600">PORTRAIT PLACEHOLDER</text>
+  </g>
+
+  <!-- Bottom subtle caption -->
+  <g transform="translate(150, 646)">
+    <rect width="340" height="40" rx="12" fill="rgba(15,23,42,0.76)" stroke="rgba(255,255,255,0.1)"/>
+    <text x="170" y="25" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12">Replace /public/images/profile-placeholder.svg</text>
+  </g>
+</svg>

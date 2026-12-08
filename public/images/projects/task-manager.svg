@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bgTask" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1119"/>
+      <stop offset="100%" stop-color="#131926"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgTask)"/>
+  <circle cx="150" cy="100" r="180" fill="#38BDF8" fill-opacity="0.12"/>
+  <circle cx="670" cy="400" r="190" fill="#6366F1" fill-opacity="0.13"/>
+
+  <!-- Main Workspace Window -->
+  <rect x="48" y="42" width="704" height="416" rx="18" fill="#101420" stroke="rgba(255,255,255,0.1)" stroke-width="1.5"/>
+  <!-- Sidebar -->
+  <rect x="48" y="42" width="156" height="416" rx="18" fill="#141928"/>
+  <rect x="70" y="72" width="84" height="14" rx="4" fill="#E2E8F0" fill-opacity="0.85"/>
+  <rect x="70" y="114" width="112" height="28" rx="7" fill="rgba(99,102,241,0.22)" stroke="rgba(99,102,241,0.4)"/>
+  <rect x="70" y="152" width="112" height="24" rx="6" fill="rgba(255,255,255,0.04)"/>
+  <rect x="70" y="186" width="112" height="24" rx="6" fill="rgba(255,255,255,0.04)"/>
+  <rect x="70" y="220" width="112" height="24" rx="6" fill="rgba(255,255,255,0.04)"/>
+
+  <!-- Kanban Header -->
+  <rect x="226" y="70" width="160" height="16" rx="4" fill="#E2E8F0" fill-opacity="0.9"/>
+  <rect x="630" y="66" width="96" height="28" rx="8" fill="#6366F1"/>
+
+  <!-- Column 1: Backlog -->
+  <rect x="226" y="114" width="156" height="318" rx="12" fill="#161B2A" stroke="rgba(255,255,255,0.07)"/>
+  <circle cx="246" cy="136" r="5" fill="#94A3B8"/>
+  <rect x="258" y="131" width="64" height="10" rx="3" fill="#CBD5E1"/>
+  <rect x="238" y="156" width="132" height="74" rx="9" fill="#1D2437" stroke="rgba(255,255,255,0.07)"/>
+  <rect x="250" y="170" width="94" height="10" rx="3" fill="#E2E8F0"/>
+  <rect x="250" y="188" width="60" height="8" rx="3" fill="#64748B"/>
+  <rect x="250" y="206" width="44" height="14" rx="4" fill="rgba(56,189,248,0.2)"/>
+  <rect x="238" y="242" width="132" height="74" rx="9" fill="#1D2437" stroke="rgba(255,255,255,0.07)"/>
+  <rect x="250" y="256" width="88" height="10" rx="3" fill="#E2E8F0"/>
+  <rect x="250" y="274" width="70" height="8" rx="3" fill="#64748B"/>
+  <rect x="250" y="292" width="48" height="14" rx="4" fill="rgba(99,102,241,0.22)"/>
+
+  <!-- Column 2: In Progress -->
+  <rect x="398" y="114" width="156" height="318" rx="12" fill="#161B2A" stroke="rgba(255,255,255,0.07)"/>
+  <circle cx="418" cy="136" r="5" fill="#38BDF8"/>
+  <rect x="430" y="131" width="76" height="10" rx="3" fill="#CBD5E1"/>
+  <rect x="410" y="156" width="132" height="86" rx="9" fill="#1D2437" stroke="rgba(56,189,248,0.35)"/>
+  <rect x="422" y="170" width="98" height="10" rx="3" fill="#E2E8F0"/>
+  <rect x="422" y="188" width="80" height="8" rx="3" fill="#64748B"/>
+  <rect x="422" y="212" width="54" height="14" rx="4" fill="rgba(245,158,11,0.22)"/>
+  <rect x="410" y="254" width="132" height="74" rx="9" fill="#1D2437" stroke="rgba(255,255,255,0.07)"/>
+  <rect x="422" y="268" width="82" height="10" rx="3" fill="#E2E8F0"/>
+  <rect x="422" y="286" width="64" height="8" rx="3" fill="#64748B"/>
+  <rect x="422" y="304" width="48" height="14" rx="4" fill="rgba(56,189,248,0.2)"/>
+
+  <!-- Column 3: Completed -->
+  <rect x="570" y="114" width="156" height="318" rx="12" fill="#161B2A" stroke="rgba(255,255,255,0.07)"/>
+  <circle cx="590" cy="136" r="5" fill="#10B981"/>
+  <rect x="602" y="131" width="66" height="10" rx="3" fill="#CBD5E1"/>
+  <rect x="582" y="156" width="132" height="70" rx="9" fill="#1D2437" stroke="rgba(16,185,129,0.25)"/>
+  <rect x="594" y="170" width="96" height="10" rx="3" fill="#E2E8F0"/>
+  <rect x="594" y="188" width="66" height="8" rx="3" fill="#64748B"/>
+  <rect x="594" y="204" width="46" height="12" rx="4" fill="rgba(16,185,129,0.22)"/>
+</svg>
